@@ -98,6 +98,24 @@ Frontend for a modern web experience, focused on clean UI and smooth interaction
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+**⭐ [Star Gazer AI](https://github.com/anu-xo/StarGazerAI)** · [Live Demo](https://stargazerai-7k3nlr4e2j7jjhv6rtbptp.streamlit.app/)
+<br>
+An ML app that predicts whether a GitHub repository has Low, Medium or High popularity from its public metadata.
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/-XGBoost-189FDD?style=flat-square)
+![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+- Built a balanced dataset of 6,000 repositories across 10 languages using the GitHub REST API
+- Compared Logistic Regression, Random Forest and XGBoost; best model (XGBoost) reached 92.6% test accuracy and 0.926 macro F1
+- Streamlit app shows class probabilities and can auto-fill inputs from any `owner/repo`
+
+</td>
+</tr>
 </table>
 
 ---
