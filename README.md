@@ -18,7 +18,6 @@
 
 I'm an engineering student who learns by **shipping full projects**, not just following tutorials. Right now I'm deep in building **ThreadVerse**, a full-stack Reddit-style community platform — real-time sockets, ranking algorithms, auth, the works.
 
-- 🔭 Currently building **ThreadVerse** — a Reddit-style social platform
 - 🌱 Sharpening DSA + system design fundamentals for off-campus placements
 - ⚡ Comfortable across the stack: React frontend to Node/Express/MongoDB backend
 - 🎯 Goal: land a strong product-engineering role (targeting top product companies)
