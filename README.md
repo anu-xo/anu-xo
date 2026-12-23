@@ -132,32 +132,6 @@ An ML app that predicts whether a GitHub repository has Low, Medium or High popu
 
 <div align="center">
 
-### 📈 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anu-xo&theme=react-dark&hide_border=true" width="90%"/>
-
-</div>
-
-<!-- snake animation — see workflow setup note below -->
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/anu-xo/anu-xo/output/github-contribution-grid-snake.svg" width="90%"/>
-
-</div>
-
----
-
-### 🎯 Currently Focused On
-
-<div align="center">
-
-![](https://progress-bar.dev/70/?title=ThreadVerse%20build&width=300&color=8a2be2)
-![](https://progress-bar.dev/45/?title=DSA%20%2B%20Interview%20Prep&width=300&color=8a2be2)
-
-</div>
-
----
-
 ### 📫 Connect With Me
 
 <div align="center">
