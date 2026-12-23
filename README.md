@@ -132,6 +132,8 @@ An ML app that predicts whether a GitHub repository has Low, Medium or High popu
 
 <div align="center">
 
+---
+
 ### 📫 Connect With Me
 
 <div align="center">
