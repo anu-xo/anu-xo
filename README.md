@@ -130,8 +130,6 @@ An ML app that predicts whether a GitHub repository has Low, Medium or High popu
 
 </div>
 
-<div align="center">
-
 ---
 
 ### 📫 Connect With Me
@@ -139,7 +137,7 @@ An ML app that predicts whether a GitHub repository has Low, Medium or High popu
 <div align="center">
 
 [![Gmail](https://img.shields.io/badge/Email-anuradhaa.vits%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anuradhaa.vits@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anuradha%20Joshi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anuradha-joshi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anuradha%20Joshi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anuradha-joshi-68714b39b)
 [![GitHub](https://img.shields.io/badge/GitHub-anu--xo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anu-xo)
 
 </div>
